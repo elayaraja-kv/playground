@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "kubernetes": {
+      "command": "/usr/local/bin/kubernetes-mcp-server"
+    },
+    "k8s-mcp": {
+      "command": "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3",
+      "args": ["/Users/nz3es/git/playground/k8s-mcp/server.py"]
+    }
+  }
+}
